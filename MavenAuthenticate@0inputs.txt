@@ -1,0 +1,6 @@
+MavenAuthenticate@0inputs:
+mavenServiceConnection:'YourMavenSeriveConnection'
+mavenPomFile:'path/to/your/pom_xml'
+options:'-Xmx3072m
+mavenPomFile:'path/to/your/pom.xml'goals:'clean package'
+options:'-Xmx3072m'
